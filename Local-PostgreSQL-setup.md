@@ -13,3 +13,11 @@ Once postgres is setup you should be able to run
 bin/rake db:create
 ```
 to initialize the development and test schemas.
+
+## Access the database in the container
+```bash
+docker exec -it minutes_maid_db_1 /bin/bash
+psql -U postgres
+```
+
+```
