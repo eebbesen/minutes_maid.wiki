@@ -24,5 +24,3 @@ docker-compose run web bin/rake db:create
 docker exec -it minutes_maid_db_1 /bin/bash
 psql -U postgres
 ```
-
-```
